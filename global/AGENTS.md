@@ -46,6 +46,11 @@ what you need, edit the file by hand: it is ordinary Markdown.
   at the end of a finished card's first paragraph, like `(2026-12-27)`. Don't
   add new nested checkboxes. Questions are bullets inside the card that start
   with `**Question:**`, and replies ones with `**Answer:**`.
+- If the user asks you to watch the to-do list: do every card that is ready, one
+  at a time, then run `todo wait` in the background. It ends when a card is
+  ready or a question has been answered; then start again. While watching, put
+  questions on the cards with `todo ask` and go on to the next card, rather than
+  stopping to ask. `todo help wait` has the steps.
 - Don't run `todo archive` or `todo clean --yes` unless asked.
 
 Attachments are in `docs/todo-attachments/`. If a project has some and Git
