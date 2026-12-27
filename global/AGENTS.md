@@ -10,6 +10,48 @@ Tools available on this machine:
 
 - **md2html** — converts Markdown to HTML (`md2html --help` for usage).
   Use it when HTML output of a Markdown document is wanted.
+- **todo** — manages a project's `TODO.md`, together with a web page the user
+  has open. See "To-dos" below.
+
+## To-dos
+
+Projects keep their to-do list in `TODO.md` in the root. Use the `todo` command
+to work with it, from anywhere in the repo. If it isn't installed, or can't do
+what you need, edit the file by hand: it is ordinary Markdown.
+
+- `todo` says what is in progress and what is next. `todo list` lists the open
+  cards, and `todo show CARD` gives one in full. Read a card in full before
+  starting it, and open its attachments.
+- `todo start CARD` when you begin. `todo add "text"` for new work you find.
+- `todo done CARD@CODE -m "note"` when it is finished and checked. `todo show`
+  and `todo start` print the CODE, which stands for the card's exact text. If
+  the user has changed the card since, the command refuses and shows the new
+  text. Read it, and do what it now asks before trying again.
+- CARD is the short ID from the list, or part of the title. `todo help` has the
+  rest.
+- Questions for the user go on the card with `todo ask CARD "question"` when
+  there are several, or when the user isn't around. The page marks the card as
+  needing a reply. Otherwise just ask in the conversation. `todo` lists what
+  has been answered; follow an answer up with `todo note CARD "..."`, or by
+  finishing the card.
+- The user may edit the file at any time, so look again rather than relying on
+  an earlier listing.
+- Cards under a "Backlog" heading are not ready. Don't start them unless asked.
+- By hand: `- [ ]` is to do, `- [~]` in progress, `- [x]` done, with the date
+  at the end of a finished card's first paragraph, like `(2026-12-27)`. Don't
+  add new nested checkboxes. Questions are bullets inside the card that start
+  with `**Question:**`, and replies ones with `**Answer:**`.
+- Don't run `todo archive` or `todo clean --yes` unless asked.
+
+Attachments are in `docs/todo-attachments/`. If a project has some and Git
+doesn't ignore them (check with `git check-ignore`), and its `AGENTS.md` doesn't
+say what was decided, ask the user whether to commit to-do attachments in that
+project, before committing any:
+
+- **Yes:** note the decision in the project's `AGENTS.md`, and in a line of
+  plain text (not a checkbox) near the top of its `TODO.md`.
+- **No:** add `/docs/todo-attachments/` to the project's `.gitignore`. No notes
+  needed.
 
 ## File references
 
