@@ -43,8 +43,8 @@ what you need, edit the file by hand: it is ordinary Markdown.
   CARD moves all that are not started. Use that rather than moving cards or
   headings by hand.
 - By hand: `- [ ]` is to do, `- [~]` in progress, `- [x]` done, with the date
-  at the end of a finished card's first paragraph, like `(2026-12-27)`. Don't
-  add new nested checkboxes. Questions are bullets inside the card that start
+  and time at the end of a finished card's first paragraph, like
+  `(2026-12-27 15:04)`. Don't add new nested checkboxes. Questions are bullets inside the card that start
   with `**Question:**`, and replies ones with `**Answer:**`.
 - If the user asks you to watch the to-do list: do every card that is ready, one
   at a time, then run `todo wait` in the background. It ends when a card is
