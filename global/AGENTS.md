@@ -37,6 +37,11 @@ what you need, edit the file by hand: it is ordinary Markdown.
 - The user may edit the file at any time, so look again rather than relying on
   an earlier listing.
 - Cards under a "Backlog" heading are not ready. Don't start them unless asked.
+  The backlog has the same sections as the rest of the file: `## Bugs` pairs
+  with `### Bugs` under `## Backlog`. `todo move CARD --backlog` or `--ready`
+  moves a card to the same section on the other side, and `--all` in place of
+  CARD moves all that are not started. Use that rather than moving cards or
+  headings by hand.
 - By hand: `- [ ]` is to do, `- [~]` in progress, `- [x]` done, with the date
   at the end of a finished card's first paragraph, like `(2026-12-27)`. Don't
   add new nested checkboxes. Questions are bullets inside the card that start
