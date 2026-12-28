@@ -27,8 +27,13 @@ what you need, edit the file by hand: it is ordinary Markdown.
   and `todo start` print the CODE, which stands for the card's exact text. If
   the user has changed the card since, the command refuses and shows the new
   text. Read it, and do what it now asks before trying again.
-- CARD is the short ID from the list, or part of the title. `todo help` has the
+- CARD is the short ID from the list, or part of the title. The user may write
+  one as `todo:ab12c`: look it up with `todo show ab12c`. `todo help` has the
   rest.
+- If something is broken, give its card the label `defect`: `todo add "The login
+  page is blank" --label defect`, or `todo label CARD defect`. The user sees it in
+  red. In the file it is the word `#defect` at the end of the card's first line.
+  For any other label, use one that `todo labels` lists if it fits.
 - Questions for the user go on the card with `todo ask CARD "question"` when
   there are several, or when the user isn't around. The page marks the card as
   needing a reply. Otherwise just ask in the conversation. `todo` lists what
