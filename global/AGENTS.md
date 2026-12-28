@@ -86,8 +86,8 @@ Co-Authored-By: <Model Name> <noreply@<vendor domain>>
 - Always end with a `Co-Authored-By:` trailer naming the model that wrote
   the change, e.g.:
   - `Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>`
-  - `Co-Authored-By: GPT-5 <noreply@openai.com>`
-  - `Co-Authored-By: Gemini 3 Pro <noreply@google.com>`
+  - `Co-Authored-By: GPT-6.2 Astra <noreply@openai.com>`
+  - `Co-Authored-By: Gemini Neon <noreply@google.com>`
 
 ## Git usage
 
