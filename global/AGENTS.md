@@ -9,6 +9,8 @@ there, not at the symlinked locations.
 Never SSH onto any of the user's servers unless he has explicitly told you to
 in that session.  It's ok to ask for permission but please respect this.
 
+Note: git over SSH is fine, no need to ask about that.
+
 ## Environment
 
 Tools available on this machine:
