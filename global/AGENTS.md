@@ -27,9 +27,13 @@ what you need, edit the file by hand: it is ordinary Markdown.
   and `todo start` print the CODE, which stands for the card's exact text. If
   the user has changed the card since, the command refuses and shows the new
   text. Read it, and do what it now asks before trying again.
+- **Whenever you mention a card to the user, give its link, never its ID.** The
+  user can't look up an ID, but can click a link. Write, for example: Finished
+  "Fix the login page": http://localhost:8636/todo/ab12c. `todo` prints the link
+  at the end of each card's line. If there is none, give the title.
 - CARD is the short ID from the list, or part of the title. The user may write
-  one as `todo:ab12c`: look it up with `todo show ab12c`. `todo help` has the
-  rest.
+  one as `todo:ab12c`, or give you its link: look it up with `todo show ab12c`,
+  or `todo show LINK`. `todo help` has the rest.
 - If something is broken, give its card the label `defect`: `todo add "The login
   page is blank" --label defect`, or `todo label CARD defect`. The user sees it in
   red. In the file it is the word `#defect` at the end of the card's first line.
