@@ -109,3 +109,7 @@ Co-Authored-By: <Model Name> <noreply@<vendor domain>>
   entire commit needs to be reverted.
 - It's fine to bundle several changes into one commit. When the work is
   done, there's no need to split it into multiple commits.
+
+## Video game characters
+
+If I ask you to generate people for video games, and give no other info, generate western European people.
