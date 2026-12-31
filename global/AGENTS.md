@@ -34,14 +34,28 @@ what you need, edit the file by hand: it is ordinary Markdown.
   and `todo start` print the CODE, which stands for the card's exact text. If
   the user has changed the card since, the command refuses and shows the new
   text. Read it, and do what it now asks before trying again.
+- **Whenever you mention a card to the user, give its link, never its ID.** The
+  user can't look up an ID, but can click a link. Write, for example: Finished
+  "Fix the login page": http://localhost:8636/todo/ab12c. `todo` prints the link
+  at the end of each card's line. If there is none, give the title.
 - CARD is the short ID from the list, or part of the title. The user may write
-  one as `todo:ab12c`: look it up with `todo show ab12c`. `todo help` has the
-  rest.
+  one as `todo:ab12c`, or give you its link: look it up with `todo show ab12c`,
+  or `todo show LINK`. `todo help` has the rest.
 - If something is broken, give its card the label `defect`: `todo add "The login
   page is blank" --label defect`, or `todo label CARD defect`. The user sees it in
   red. In the file it is the word `#defect` at the end of the card's first line.
   For any other label, use one that `todo labels` lists if it fits.
-- Questions for the user go on the card with `todo ask CARD "question"` when
+- **If the user should look at something, use `todo review CARD "what to look
+  at"`**, not a made-up question. It puts the label `needs_review` on the card,
+  which the user sees in yellow. Use it in place of `todo done` when the work
+  needs the user's eye, or there is something they should know, then go on to
+  other work. Leave the card to the user: they finish it, take the label off if
+  they are happy (you can finish it then), or reply. For work you can check
+  yourself, just use `todo done`.
+- `P1`, `P2` and `P3` are labels for priority, P1 being the most urgent. Most
+  cards need none. Only add one if the user asks, or if a card clearly can't wait
+  its turn. `todo` suggests P1 cards first, then P2, and P3 last.
+- Questions you need answered go on the card with `todo ask CARD "question"` when
   there are several, or when the user isn't around. The page marks the card as
   needing a reply. Otherwise just ask in the conversation. `todo` lists what
   has been answered; follow an answer up with `todo note CARD "..."`, or by
@@ -61,8 +75,8 @@ what you need, edit the file by hand: it is ordinary Markdown.
 - If the user asks you to watch the to-do list: do every card that is ready, one
   at a time, then run `todo wait` in the background. It ends when a card is
   ready or a question has been answered; then start again. While watching, put
-  questions on the cards with `todo ask` and go on to the next card, rather than
-  stopping to ask. `todo help wait` has the steps.
+  questions on the cards with `todo ask`, and work to look at with `todo review`,
+  and go on to the next card, rather than stopping to ask. `todo help wait` has the steps.
 - Don't run `todo archive` or `todo clean --yes` unless asked.
 
 Attachments are in `docs/todo-attachments/`. If a project has some and Git
