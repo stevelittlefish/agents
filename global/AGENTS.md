@@ -4,6 +4,13 @@ These instructions apply to every coding agent (Claude Code, Codex, pi,
 Antigravity, opencode). They are installed from `~/git/agents` — edit them
 there, not at the symlinked locations.
 
+## SSH
+
+Never SSH onto any of the user's servers unless he has explicitly told you to
+in that session.  It's ok to ask for permission but please respect this.
+
+Note: git over SSH is fine, no need to ask about that.
+
 ## Environment
 
 Tools available on this machine:
