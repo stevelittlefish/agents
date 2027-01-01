@@ -20,6 +20,17 @@ Tools available on this machine:
 - **todo** — manages a project's `TODO.md`, together with a web page the user
   has open. See "To-dos" below.
 
+## Project blueprints
+
+`~/git/agents/blueprints` says how the user likes each kind of project built, with
+starter files to copy: `go-server`, `go-cli`, `rust-gui` and `cpp-native`.
+
+- When the user names one ("the standard Go project"), or asks for a new project,
+  read `~/git/agents/blueprints/README.md` and follow it. If they didn't say which,
+  pick the one that fits and tell them.
+- In an existing project, its own `AGENTS.md` wins. Don't bring in a blueprint
+  unless asked.
+
 ## To-dos
 
 Projects keep their to-do list in `TODO.md` in the root. Use the `todo` command

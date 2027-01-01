@@ -23,6 +23,12 @@ pi, Antigravity and opencode.
      binary (checksum-verified) to `~/opt/md2html`, symlinked into
      `~/.local/bin/md2html`.
 
+3. **Project blueprints** — [`blueprints/`](blueprints/README.md) holds the
+   architecture, rules and starter files for each kind of project: Go servers,
+   Go command-line tools, Rust desktop programs, and C++ written like C. To use
+   one, tell an agent something like "start this as a go-server from my agents
+   repo". The global instructions say where to find them.
+
 ## Install
 
 ```sh

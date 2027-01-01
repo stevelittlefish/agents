@@ -1,0 +1,8 @@
+# Settings for APPNAME: checked in, and the same everywhere.
+#
+# Secrets, and anything that differs between environments, go in .env. See
+# .env.example. Unknown settings in here are an error.
+
+[server]
+# The address the web server listens on.
+listen = ":8080"

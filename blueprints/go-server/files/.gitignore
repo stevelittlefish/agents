@@ -1,0 +1,6 @@
+# Secrets. Never commit.
+/.env
+
+/data/
+/dist/
+/APPNAME
